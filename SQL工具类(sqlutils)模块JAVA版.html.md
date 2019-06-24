@@ -556,7 +556,3 @@ com.dksou.fitting.sqlutils.service.ResultEntity.java
      }
    }
    ```
-
-**[<上一章-Rdmbs或hdfs数据导入至elasticsearch>](Rdmbs或hdfs数据导入至elasticsearch.html) [<下一章-实时流(stream)模块JAVA版>](实时流(stream)模块JAVA版.html)**</br>
-
-**[<回到-主页>](home)[<回到-用户开发使用手册java版>](用户开发使用手册java版.html)**
