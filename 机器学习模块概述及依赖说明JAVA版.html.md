@@ -23,7 +23,3 @@ com.dksou.fitting.ml.service.DKML.java
 com.dksou.fitting.ml.service.DKMLConf.java
 ```
 
-
-**[<下一章-逻辑回归java版>](逻辑回归java版.html)** </br>
-
-**[<回到-主页>](home)**     **[<回到-用户开发使用手册java版>](用户开发使用手册java版.html)**    **[<回到-机器学习(ml)模块java版>](机器学习(ml)模块java版.html)**   
