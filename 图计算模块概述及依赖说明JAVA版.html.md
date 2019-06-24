@@ -42,7 +42,5 @@ com.dksou.fitting.graphx.service.DKGraphxConf.java
 
 
 
-**[<下一章-图计算>](图计算.html)** </br>
 
-**[<回到-主页>](home)**     **[<回到-用户开发使用手册java版>](用户开发使用手册java版.html)**    **[<回到-图计算(graphx)模块JAVA版>](图计算(graphx)模块JAVA版.html)**   
 
