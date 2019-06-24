@@ -20,7 +20,3 @@
      - #### [SQL Server数据库数据导入至ElasticSearch](RDMBS或HDFS数据导入至ElasticSearch.html#sql-server数据库数据导入至elasticsearch)
 
 
-
-**[<上一章-开发依赖说明JAVA版>](开发依赖说明JAVA版.html)**   **[<下一章-数据源模块概述及依赖说明>](数据源模块概述及依赖说明.html)** </br>
-
-**[<回到-主页>](home)[<回到-用户开发使用手册java版>](用户开发使用手册java版.html)** 
