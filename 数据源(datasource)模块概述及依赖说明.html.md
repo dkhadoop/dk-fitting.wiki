@@ -26,6 +26,3 @@ com.dksou.fitting.datasource.service.FileData.java
 com.dksou.fitting.datasource.service.ResultEntity.java
 ```
 
-**[<下一章-关系型数据库与大数据平台之间的数据导入导出>](关系型数据库与大数据平台之间的数据导入导出.html)** </br>
-
-**[<回到-主页>](home)     [<回到-用户开发使用手册java版>](用户开发使用手册java版.html) [<回到-数据源(datasource)模块java版>](数据源(datasource)模块java版.html)** 
